@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cp-visualizer"
+version = "0.1.0"
+description = "Visualizes test inputs and algorithm state as SVG/HTML: graphs, trees, grids, arrays, DP tables and intervals, plus a Python execution tracer that records variable changes per line."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "JANIN A APURBA", email = "japurba97@gmail.com"}]
+keywords = ["research", "automation", "reproducibility", "academic"]
+dependencies = []
+
+[project.scripts]
+cp-visualizer = "cp_visualizer.cli:main"
+
+[tool.setuptools]
+packages = ["cp_visualizer"]
